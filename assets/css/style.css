@@ -218,9 +218,7 @@ header .navbar ul li a:hover {
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
   cursor: pointer;
 }
-.home .image img:hover {
-  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
-}
+
 .home .content h2 {
   font-size: 5rem;
   font-weight: 800;
@@ -365,12 +363,8 @@ header .navbar ul li a:hover {
   height: auto;
   border-radius: 5%;
   box-shadow: 0 5px 10px rgba(0, 0, 0, 0.6);
-  mix-blend-mode: luminosity;
   transition: 0.3s;
   cursor: pointer;
-}
-.about .row .image img:hover {
-  mix-blend-mode: normal;
 }
 .about .row .content {
   flex: 1 1 45rem;
